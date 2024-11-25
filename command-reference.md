@@ -120,7 +120,7 @@ essentially: `tempvar <operatorCode> compareTo`
 
 options 6 and 8 don't use the `compareTo` argument, so it doesn't matter what you set it to if you chose any of those.
 
-## `| <[label] label>`
+## `| <[label] label (= 1)>`
 jump to the label `label`.
 
 ## ``​` <[label] label>``
