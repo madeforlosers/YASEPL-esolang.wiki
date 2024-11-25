@@ -3,34 +3,34 @@ theres 2 ways to create variables of different types. theres `=`, and `£`. (and
 
 # `=`
 
-(syntax: `=<variable name>`)
+(syntax: `= <[varname] variable>`)
 
 creates a variable and sets it to the number 0. This does not limit what you can set the variable to. you can change it to a string, for all that I care!
 
-this will add `<variable name>` to **tempvar**
+this will add `variable` to `tempvar`
 
 # `£`
 
-(syntax: `£<variable name>`)
+(syntax: `£ <[varname] listname>`)
 
 creates an empty list variable.
 
-this will add `<variable name>` to **tempvar**
+this will add `<variable name>` to `tempvar`
 
 # use 'em
 
 theres 3 different ways a variable is taken for a command to use. 
 
-1. from tempvar
+1. from `tempvar`
 2. from the arguments as what it contains
 3. from the arguments as the name of the variable (**varstring**)
 
 
-## sidetrack wtf is tempvar
+## sidetrack wtf is `tempvar`
 
-**tempvar** is a temporary variable that contains the name of the last loaded variable to use in commands. 
+`tempvar` is a temporary variable that contains the name of the last loaded variable to use in commands. 
 
-you can use the `!<variable name>` command to change it to a given variable
+you can use the `! <[varname] variable (= firstvar)>` command to change it to a given variable
 
 for example, the `+` command adds (unless stated in argument) 1 to the currently loaded variable. 
 
