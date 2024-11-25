@@ -1,6 +1,24 @@
-**YASEPL has 4 types. number, string, list, and labels** (technically there's one more (varstring) but its a subtype of string lol)
+**YASEPL has 6 types. number, string, list, label, varstring and varname**
 
-they work exactly like they would in node.js (except for labels). 
+
+most of them work exactly like they would in node.js (number, string, lists). 
+
+## number
+means a number, or a variable holding a number.
+
+## string
+means a string (text surrounded by quotes), or a variable holding a string.
+
+## varstrings
+means a string that holds the name of a variable. they are needed due to limitations of the interpreter
+
+## varname
+varstring without quotes. this is only required in very few commands.
+
+## list
+a list.
+
+
 
 ## labels
 
@@ -16,9 +34,6 @@ labels are points in the code that you can jump back to. You create them by usin
 ‽this outputs infinitely.‽
 ```
 
-## varstrings
-
-varstrings are just variables, as strings. Sometimes they are needed for commands because of limitations with the interpreter.
 
 not much more here. 
 
